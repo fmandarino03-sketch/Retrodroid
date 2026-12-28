@@ -25,3 +25,4 @@ El convertidor puede agregar permisos propios: revisalos antes de instalar.
 
 Requiere tu propia clave de API de Anthropic (servicio pago).
 No la incluyas en el repositorio.
+AVISO IMPORTANTE:este proyecto no esta afilado ni a samsung ni apple ni ninguna marca parecida 
